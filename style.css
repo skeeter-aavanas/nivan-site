@@ -84,6 +84,9 @@ nav a:hover { color: var(--ink); }
   box-shadow: 0 0 0 1.5px rgba(255,255,255,.12), 0 30px 60px rgba(0,0,0,.45);
 }
 .phone img { border-radius: 33px; width: 100%; }
+.phone img.fit { aspect-ratio: 393 / 851; object-fit: contain; }
+.phone img.fit.light { background: rgb(220, 239, 248); }
+.phone img.fit.dark { background: rgb(7, 23, 34); }
 .hero-phones .phone { position: absolute; width: 250px; }
 .hero-phones .front { left: 50%; top: 10px; transform: translateX(-62%) rotate(-4deg); z-index: 2; }
 .hero-phones .back { left: 50%; top: 60px; transform: translateX(8%) rotate(7deg); opacity: .92; }
