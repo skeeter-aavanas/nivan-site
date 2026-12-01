@@ -184,3 +184,6 @@ nav a.lang { border: 1px solid currentColor; border-radius: 99px; padding: 2px 1
   box-shadow: 0 8px 22px rgba(24,166,238,.35), inset 0 0 0 1px rgba(255,255,255,.18);
 }
 .privacy > svg { background: rgba(31,184,106,.14); border-color: rgba(31,184,106,.45); stroke: var(--green-light); }
+
+/* Nivan Pro label, larger */
+.pro-card .eyebrow { display: inline-block; font-size: 1.05rem; letter-spacing: .14em; padding: 6px 14px; border-radius: 99px; background: rgba(10,26,41,.28); color: var(--green-light); margin-bottom: 16px; }
