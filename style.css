@@ -5,25 +5,15 @@
   --blue-light: #18A6EE;
   --green: #1FB86A;
   --green-light: #7BF0A8;
-  --ink: #12263A;
-  --muted: #56697B;
-  --bg: #FFFFFF;
-  --soft: #F1F7FC;
-  --card: #FFFFFF;
-  --line: #DFE9F2;
-  --link: #0D6FAE;
-  color-scheme: light dark;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --ink: #E8F1F8;
-    --muted: #9DB1C3;
-    --bg: #0B1722;
-    --soft: #0F2131;
-    --card: #132637;
-    --line: #23394C;
-    --link: #4CBDF5;
-  }
+  /* One dark theme for every visitor: it reads better than the white version. */
+  --ink: #EEF5FB;
+  --muted: #B3C4D3;
+  --bg: #0B1722;
+  --soft: #0F2131;
+  --card: #132637;
+  --line: #23394C;
+  --link: #5CC6F7;
+  color-scheme: dark;
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
@@ -73,7 +63,7 @@ nav a:hover { color: var(--ink); }
   font-weight: 700; font-size: 1.15rem; line-height: 1.1; box-shadow: 0 10px 30px rgba(0,0,0,.25);
 }
 .store svg { width: 26px; height: 26px; color: var(--green); }
-.store small { display: block; font-size: .72rem; font-weight: 500; color: var(--muted); }
+.store small { display: block; font-size: .72rem; font-weight: 500; color: #56697B; }
 .soon { font-size: .88rem; color: rgba(255,255,255,.7); line-height: 1.4; }
 .ticks { list-style: none; padding: 0; margin: 28px 0 0; display: flex; gap: 22px; flex-wrap: wrap; font-size: .95rem; color: rgba(255,255,255,.85); }
 .ticks li::before { content: "✓"; color: var(--green-light); font-weight: 800; margin-right: 8px; }
