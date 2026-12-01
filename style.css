@@ -187,3 +187,6 @@ nav a.lang { border: 1px solid currentColor; border-radius: 99px; padding: 2px 1
 
 /* Nivan Pro label, larger */
 .pro-card .eyebrow { display: inline-block; font-size: 1.05rem; letter-spacing: .14em; padding: 6px 14px; border-radius: 99px; background: rgba(10,26,41,.28); color: var(--green-light); margin-bottom: 16px; }
+
+/* Step numbers match the feature icon tiles */
+.num { width: 52px; height: 52px; border-radius: 14px; font-size: 1.2rem; background: linear-gradient(135deg, var(--blue-light) 0%, #6A4BFF 100%); box-shadow: 0 8px 22px rgba(24,166,238,.35), inset 0 0 0 1px rgba(255,255,255,.18); }
