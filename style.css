@@ -175,3 +175,12 @@ nav a.lang { border: 1px solid currentColor; border-radius: 99px; padding: 2px 1
   -webkit-mask-image: linear-gradient(90deg, rgba(0,0,0,.25) 0%, rgba(0,0,0,.35) 40%, #000 62%); mask-image: linear-gradient(90deg, rgba(0,0,0,.25) 0%, rgba(0,0,0,.35) 40%, #000 62%); pointer-events: none; z-index: 0; max-width: none; }
 .hero > .wrap { position: relative; z-index: 1; }
 @media (max-width: 860px) { .hero .mesh { height: 22%; bottom: 20px; opacity: .8; -webkit-mask-image: none; mask-image: none; } }
+
+/* Feature icons: stand out on the dark background */
+.feat svg {
+  width: 52px; height: 52px; padding: 13px; border: 0;
+  background: linear-gradient(135deg, var(--blue-light) 0%, #6A4BFF 100%);
+  stroke: #fff; stroke-width: 2.1;
+  box-shadow: 0 8px 22px rgba(24,166,238,.35), inset 0 0 0 1px rgba(255,255,255,.18);
+}
+.privacy > svg { background: rgba(31,184,106,.14); border-color: rgba(31,184,106,.45); stroke: var(--green-light); }
