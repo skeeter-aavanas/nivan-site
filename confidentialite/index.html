@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Politique de confidentialité – Nivan</title>
+  <meta name="description" content="Politique de confidentialité de l'application Nivan : aucune donnée envoyée sans votre accord.">
+  <link rel="icon" href="/img/nivan.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="/"><img src="/img/nivan.svg" alt="">Nivan</a>
+      <nav><a href="/">Accueil</a><a href="#english">English</a></nav>
+    </header>
+
+    <main class="doc">
+      <h1>Politique de confidentialité</h1>
+      <p class="small">Dernière mise à jour : 30 novembre 2026</p>
+      <p><strong>Nivan ne demande aucun compte, n'affiche aucune publicité et n'envoie aucune donnée sans votre accord.</strong></p>
+
+      <h2>Qui sommes-nous</h2>
+      <!-- TODO avant mise en ligne : remplacer les trois champs surlignés. -->
+      <p>Nivan est une application éditée par MARBRE Studio, entreprise individuelle de <span class="todo">[Nom Prénom]</span>, <span class="todo">[adresse]</span>, SIRET <span class="todo">[à compléter]</span>.</p>
+      <p>Contact pour toute question sur vos données : <a href="mailto:contact@nivan.app">contact@nivan.app</a>.</p>
+
+      <h2>Ce qui reste sur votre téléphone</h2>
+      <p>Ces données servent au fonctionnement de l'appli et ne quittent jamais votre téléphone.</p>
+      <table>
+        <tr><th>Donnée</th><th>Pourquoi</th><th>Envoyée ?</th></tr>
+        <tr><td>Accéléromètre et magnétomètre</td><td>Mesurer l'inclinaison et l'orientation du véhicule</td><td>Non</td></tr>
+        <tr><td>Dimensions du véhicule, réglages, calibration, hauteur des cales</td><td>Calculer la hauteur à ajouter sous chaque roue</td><td>Non</td></tr>
+        <tr><td>Position (si vous l'autorisez)</td><td>Afficher la ville, l'altitude, le lever et le coucher du soleil sur l'écran Orientation</td><td>Non</td></tr>
+      </table>
+      <p>Le nom de la ville est obtenu par le service de géocodage intégré à votre téléphone (Google sur Android, Apple sur iPhone), selon leurs propres règles de confidentialité.</p>
+
+      <h2>Mesures de terrain partagées (si vous acceptez)</h2>
+      <p>Si vous acceptez lors de votre première mesure, Nivan envoie une mesure anonyme par session pour construire une carte des emplacements les plus plats. Vous pouvez arrêter à tout moment dans Réglages, Données.</p>
+      <table>
+        <tr><th>Donnée envoyée</th><th>Précision</th></tr>
+        <tr><td>Pente du terrain avant calage (avant/arrière, gauche/droite)</td><td>Au centième de degré</td></tr>
+        <tr><td>Position</td><td>Arrondie à environ 10 m</td></tr>
+        <tr><td>Orientation du véhicule</td><td>Au degré</td></tr>
+        <tr><td>Longueur et largeur du véhicule</td><td>Arrondies à 10 cm</td></tr>
+        <tr><td>Jour de la mesure</td><td>Date seule, sans l'heure</td></tr>
+      </table>
+      <ul>
+        <li><strong>Aucun identifiant</strong> : pas de compte, pas d'identifiant d'appareil ou de publicité, pas d'adresse IP conservée avec la mesure.</li>
+        <li><strong>Base légale</strong> : votre consentement (article 6.1.a du RGPD), retirable à tout moment. Si vous le retirez, les mesures pas encore envoyées sont supprimées du téléphone.</li>
+        <li><strong>Hébergement</strong> : base de données Supabase dans l'Union européenne (Francfort). Personne ne peut lire les mesures avec la clé publique de l'appli.</li>
+        <li><strong>Usage</strong> : uniquement des statistiques par emplacement (carte des spots plats). Les mesures ne sont ni vendues ni partagées à des fins publicitaires.</li>
+        <li><strong>Durée</strong> : <span class="todo">[à décider, par exemple 5 ans]</span>, puis seules des moyennes par zone sont conservées.</li>
+      </ul>
+      <p>Comme les mesures ne sont rattachées à aucune personne, nous ne pouvons pas retrouver ni supprimer celles d'un utilisateur précis une fois envoyées.</p>
+
+      <h2>Achat Pro, publicité et traceurs</h2>
+      <ul>
+        <li><strong>Achat Nivan Pro</strong> : le paiement passe entièrement par Google Play (ou l'App Store). Nous ne voyons ni votre nom ni vos coordonnées bancaires ; l'appli reçoit seulement la confirmation que Pro est acheté.</li>
+        <li><strong>Publicité</strong> : aucune.</li>
+        <li><strong>Traceurs et statistiques</strong> : aucun outil de mesure d'audience, aucun cookie, aucun SDK publicitaire. Ce site n'en utilise pas non plus.</li>
+      </ul>
+
+      <h2>Vos droits</h2>
+      <p>Vous disposez des droits d'accès, de rectification, d'effacement, d'opposition et de retrait du consentement prévus par le RGPD. Écrivez-nous à l'adresse ci-dessus. Vous pouvez aussi adresser une réclamation à la <a href="https://www.cnil.fr/fr/plaintes">CNIL</a>.</p>
+      <p>Nous publierons ici toute modification de cette politique, avec sa date.</p>
+
+      <h2 id="english">English version</h2>
+      <p>Nivan is published by MARBRE Studio, <span class="todo">[owner name, address, SIRET]</span>. Contact: <a href="mailto:contact@nivan.app">contact@nivan.app</a>.</p>
+      <ul>
+        <li><strong>No account, no ads, no trackers.</strong> Motion sensors, settings and your location (for the Orientation screen) stay on your phone.</li>
+        <li><strong>Shared ground measurements, only if you agree.</strong> One anonymous sample per session: ground slope before blocks, position rounded to about 10 m, heading, vehicle size rounded to 10 cm, and the day (no time). No identifier is attached. Stored in the EU (Supabase, Frankfurt), used only for a map of flat pitches. Legal basis: your consent, which you can withdraw in Settings, Data; unsent samples are then deleted.</li>
+        <li><strong>Nivan Pro purchase.</strong> Handled entirely by Google Play or the App Store; we never see your name or payment details.</li>
+        <li><strong>Your rights.</strong> Access, rectification, erasure, objection and withdrawal of consent under the GDPR: write to us, or complain to the <a href="https://www.cnil.fr/fr/plaintes">CNIL</a>.</li>
+      </ul>
+    </main>
+  </div>
+  <footer>
+    <div class="wrap row">
+      <span>© 2026 Nivan, une appli MARBRE Studio</span>
+      <span><a href="/">Accueil</a> · <a href="/mentions-legales/">Mentions légales</a></span>
+    </div>
+  </footer>
+</body>
+</html>
