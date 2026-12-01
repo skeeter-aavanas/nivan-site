@@ -1,0 +1,26 @@
+name: Vérifier DNS et HTTPS
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: DNS
+        run: |
+          for d in nivan.app www.nivan.app nivan.eu; do
+            for t in A AAAA CNAME MX TXT; do
+              echo "== $d $t"; dig +short @1.1.1.1 "$d" "$t"
+            done
+          done
+      - name: HTTP et HTTPS
+        run: |
+          for u in https://nivan.app/ https://nivan.app/confidentialite/ https://nivan.app/mentions-legales/ https://www.nivan.app/ http://nivan.eu/ https://nivan.eu/; do
+            echo "== $u"; curl -sSI --max-time 20 "$u" | head -5 || true
+          done
+          echo "== Certificat nivan.app"
+          echo | openssl s_client -connect nivan.app:443 -servername nivan.app 2>/dev/null | openssl x509 -noout -subject -issuer -dates || true
